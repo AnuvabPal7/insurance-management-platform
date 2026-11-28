@@ -4,15 +4,6 @@ A full-stack web application for managing insurance operations — policies, cla
 
 **Live Demo:** https://insurance-management-platform-six.vercel.app/login
 
-## Demo Credentials
-
-| Role | Email | Password |
-|------|-------|----------|
-| Admin | admin@test.com | pass123 |
-| Customer | customer@test.com | pass123 |
-
-> Note: The backend is hosted on Render's free tier, which spins down after inactivity. The first request may take 30-60 seconds while the server wakes up.
-
 ## Overview
 
 The Insurance Management Platform digitizes the end-to-end insurance workflow — from customer onboarding and policy creation, to premium tracking, claim submission, review, and settlement — backed by a secure REST API and a responsive React frontend.
