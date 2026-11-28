@@ -71,7 +71,7 @@ The Insurance Management Platform digitizes the end-to-end insurance workflow �
 
 ### Security
 - JWT-based stateless authentication
-- Role-based authorization (\@PreAuthorize\) across all endpoints
+- Role-based authorization (`@PreAuthorize`) across all endpoints
 - BCrypt password hashing
 - Centralized exception handling with clean, safe error responses
 
@@ -85,7 +85,7 @@ The Insurance Management Platform digitizes the end-to-end insurance workflow �
 
 ## Project Structure
 
-\\\
+```
 insurance-management-platform/
 ├── src/main/java/com/insurance/management/
 │   ├── controller/     REST endpoints
@@ -105,34 +105,36 @@ insurance-management-platform/
 │       └── api/         Axios configuration
 ├── Dockerfile
 └── pom.xml
-\\\
+```
 
 ## API Highlights
 
-- \POST /api/auth/register\ / \POST /api/auth/login\ — Authentication
-- \GET /api/policies/search\ — Paginated, filterable policy search
-- \PATCH /api/claims/{id}/review\ — Claim approval workflow
-- \GET /api/reports/summary\ — Aggregated dashboard statistics
-- \POST /api/documents\ — Multipart file upload
+- `POST /api/auth/register` / `POST /api/auth/login` — Authentication
+- `GET /api/policies/search` — Paginated, filterable policy search
+- `PATCH /api/claims/{id}/review` — Claim approval workflow
+- `GET /api/reports/summary` — Aggregated dashboard statistics
+- `POST /api/documents` — Multipart file upload
 
-Full endpoint list available via the controller classes in \src/main/java/.../controller/\.
+Full endpoint list available via the controller classes in `src/main/java/.../controller/`.
 
 ## Local Setup
 
 ### Backend
-\\\ash
-git clone https://github.com/AnuvabPol7/insurance-management-platform.git
+
+```bash
+git clone https://github.com/AnuvabPal7/insurance-management-platform.git
 cd insurance-management-platform
 # Set environment variables: IMP_DB_PASSWORD, JWT_SECRET
 mvn spring-boot:run
-\\\
+```
 
 ### Frontend
-\\\ash
+
+```bash
 cd frontend
 npm install
 npm run dev
-\\\
+```
 
 ## Key Engineering Decisions
 
@@ -142,4 +144,4 @@ npm run dev
 
 ## Author
 
-Anuvab Pal — [GitHub](https://github.com/AnuvabPol7)
+Anuvab Pal — [GitHub](https://github.com/AnuvabPal7)
