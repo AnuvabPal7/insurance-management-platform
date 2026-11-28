@@ -31,6 +31,25 @@ The Insurance Management Platform digitizes the end-to-end insurance workflow â€
 - Frontend: Vercel
 - Database: Supabase (PostgreSQL)
 
+## Screenshots
+
+### Reports Dashboard
+Live policy, claim and premium statistics for Admins and Agents.
+
+![Reports Dashboard](screenshots/dashboard.jpg)
+
+### Claim Review
+Agents review, approve, reject or settle customer claims.
+
+![Claim Review](screenshots/feature.jpg)
+
+### Protected API
+Unauthenticated requests to protected endpoints are rejected with a 401 JSON error.
+
+![Protected API](screenshots/protected-api.png)
+
+---
+
 ## Features
 
 ### Customer Management
